@@ -1,0 +1,1 @@
+# Chess AI Crew - Multi-agent chess analysis system
